@@ -1,0 +1,14 @@
+# Boom Clap (03/12), plans HF. Index : 1=p2 coup de foudre, 2=p10 chat choqué, 3=p7 Cooper voit le panier, 4=p1 Cooper lève la tête, 5=p5 cœur brisé, 6=p6 chat savoure.
+plans:
+  - depart: essais/refs/bc-02.jpg
+    prompt: "Close-up of the golden retriever's face: his eyes widen, his mouth opens into a big happy smile with his tongue slightly out, his ears perk up, he looks amazed and in love. Only one dog, no cat. The camera slowly pushes in. Photorealistic, sharp focus."
+  - depart: essais/refs/bc-05.jpg
+    prompt: "Close-up of the ginger and white tabby cat sitting in the red dog bed: its eyes open very wide, its ears flatten backward and its mouth opens in shock, it looks outraged. Only one cat, no dog. The camera quickly pushes in. Photorealistic, sharp focus."
+  - depart: essais/refs/bc-06.jpg
+    prompt: "The golden retriever lying on the left under the Christmas tree turns his head to the right toward the small empty wicker basket, his ears perk up and he lifts his chest, looking excited. The cat sitting in the red bed does not move. The camera slowly pushes in. Photorealistic, sharp focus."
+  - depart: essais/refs/bc-01.jpg
+    prompt: "The golden retriever lying on the left slowly lifts his head and turns it to the right toward the big red dog bed with the gold bow, his ears perk up. The cat sitting on the gift boxes does not move. The camera stays still. Photorealistic, sharp focus."
+  - depart: essais/refs/bc-02.jpg
+    prompt: "Close-up of the golden retriever's face: his ears slowly droop down, he lowers his head a little and his eyes look sad and heartbroken. Only one dog, no cat. The camera stays still. Photorealistic, sharp focus."
+  - depart: essais/refs/bc-05.jpg
+    prompt: "The ginger and white tabby cat sitting in the red dog bed slowly turns its head toward the camera and narrows its eyes, looking smug and very pleased with itself. Only one cat, no dog. The camera stays still. Photorealistic, sharp focus."
