@@ -1,4 +1,6 @@
-# Le maître de la ruse v2. Index : 1=diversion, la boule dorée tombe et roule (image A).
+# Le maître de la ruse v2. Index : 1=le vol pendant que Cooper regarde la boule dorée (image B).
 plans:
-  - depart: essais/refs/kf-A.jpg
-    prompt: "A ginger and white tabby cat standing on its hind legs against the Christmas tree swats a big shiny gold Christmas bauble with its paw. The gold bauble falls to the wooden floor and rolls quickly to the right across the floor, in front of the round rug. Cooper, the golden retriever lying on the rug with a small red ball between his front paws, turns his head to the right to follow the rolling gold bauble. The tree stays upright. The room does not change. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/kf-B.jpg
+    prompt: "Cooper, the golden retriever lying on the round rug, keeps staring to the right at the gold Christmas bauble on the floor and does not move. The ginger and white tabby cat crouching left of the rug creeps forward, grabs the small red ball from between the dog's front paws with its mouth and trots away to the left with the red ball in its mouth. Only the cat moves. The room does not change. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/kf-B.jpg
+    prompt: "The ginger and white tabby cat crouching left of the rug quickly snatches the small red ball from between the front paws of the golden retriever with its mouth and runs away to the left, carrying the red ball. The dog keeps looking to the right at the gold bauble, motionless. Static camera. The room does not change. Photorealistic, sharp focus."
