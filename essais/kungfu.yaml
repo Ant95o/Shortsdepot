@@ -1,0 +1,6 @@
+# Le maître de la ruse. Index : 1=p6 le chat sonné (image 4), 2=p8 chute finale (image 6).
+plans:
+  - depart: essais/refs/kf-04.jpg
+    prompt: "A ginger and white tabby cat with green eyes, sitting on the wooden floor next to the Christmas tree, looks dazed: it shakes its head quickly left and right, ears flicking, then blinks slowly. The golden retriever standing on the rug with a red ball in his mouth stays perfectly still. Only the cat moves. The room does not change. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/kf-06.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, lying on a round beige rug, looks down at his empty front paws, then slowly turns his head to the left towards the cat, eyes wide, mouth closed. The ginger and white tabby cat sitting on the left with a red ball in its mouth stays still, proud. The dog keeps his head straight, no head tilt. The room does not change. Static camera. Photorealistic, sharp focus."

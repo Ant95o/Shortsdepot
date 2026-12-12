@@ -1,0 +1,14 @@
+# Jingle Bell Rock. Index : 1=p10 rire final, 2=p9 chat sur la tête (secours si pas de Flow 5), 3=p7 élan, 4=p6 chat qui sort, 5=p4 révérence, 6=p2 se lève.
+plans:
+  - depart: essais/refs/jbr-09.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, standing among scattered wrapping paper, slowly sits down upright and laughs: mouth wide open, tongue out, head tipping slightly back and shaking. A ginger and white tabby cat with a white chest, white paws and green eyes stays perfectly still, sitting on top of his head. Slow zoom out revealing the Christmas tree on the left. Photorealistic, sharp focus."
+  - depart: essais/refs/jbr-08.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, pushes up out of the pile of crumpled wrapping paper, paper sliding off his ears and neck, and gives a start of surprise: eyes suddenly wide open with the whites showing, ears shooting up, head jerking slightly back. A ginger and white tabby cat with a white chest, white paws and green eyes stays perfectly still, sitting upright on top of his head. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/jbr-07.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, crouched at the edge of the paper pile, lowers his front a little more and wiggles his rear end, ready to jump, eyes wide open and fixed on the pile, ears pricked forward, mouth closed. Only one dog moves. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/jbr-06.jpg
+    prompt: "A ginger and white tabby cat with a white chest, white paws and green eyes pokes its head a little further out of the crumpled wrapping paper, green eyes narrowed into mischievous slits, ears pointed forward, whiskers forward, then quickly ducks back down into the pile. Only the cat moves, the dog's paws stay still. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/jbr-04.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, lowers his chest to the floor into a playful bow, elbows down, rear end up, tail wagging, mouth open, tongue out, head tilted to the side. Only one dog moves. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/jbr-02.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, at the foot of the Christmas tree, finishes standing up and turns his body to face right, happy: mouth wide open, pink tongue hanging to the side, tail wagging fast. Only one dog moves. Static camera. Photorealistic, sharp focus."
