@@ -1,0 +1,14 @@
+# Le saut raté. Index : 1=p8 Cooper part avec la souris, 2=p10 chute (chat vise Cooper), 3=p9 chat outré, 4=p7 Cooper se lève vers la fenêtre (image 7 absente), 5=p6 chat sonné se relève, 6=p3 Cooper sceptique.
+plans:
+  - depart: essais/refs/psr-08.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, trots to the right across the wooden floor with a grey felt toy mouse with a red tail held in his mouth, tail wagging, ears flopping, looking pleased. The window sill stays empty. Only one dog. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/psr-10.jpg
+    prompt: "A ginger and white tabby cat with a white chest, white paws and green eyes, standing on top of the grey sofa backrest, crouches low and wiggles its hips, rear end up, eyes locked on the dog below, ears pointed forward. Cooper, the golden retriever with a red collar lying on the rug with a grey felt toy mouse between his paws, stays still, only his tail thumps the floor. The cat stays on four legs on the backrest. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/psr-09.jpg
+    prompt: "A ginger and white tabby cat with a white chest, white paws and green eyes, lying on a grey sofa cushion, suddenly opens its mouth wide in outrage, eyes wide with the whites showing, ears flattening back, head jerking back. Only one cat. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/psr-03.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, lying on a round beige rug, gets up onto his four legs and walks toward the window, looking at the grey felt toy mouse on the window sill. Only one dog. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/psr-06.jpg
+    prompt: "A ginger and white tabby cat with a white chest, white paws and green eyes, lying dazed on its back on a grey sofa cushion with its paws in the air, rolls over onto its belly and shakes its head, ears askew, eyes blinking. The grey felt toy mouse stays on the window sill. Only one cat. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/psr-03.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, lying on a round beige rug, lifts one ear and tilts his head to the side, sceptical, eyebrows moving, looking to the left. Only one dog moves. Static camera. Photorealistic, sharp focus."

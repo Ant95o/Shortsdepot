@@ -1,0 +1,6 @@
+# La nouvelle étoile. Index : 1=p4 Cooper entend (image 3), 2=p8 chute finale (image 6).
+plans:
+  - depart: essais/refs/rk-03.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, lying on a round beige rug, raises his head higher, ears perking up, eyes wide, staring at the Christmas tree on the left whose branches shake slightly. Only the dog moves. The room does not change. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/rk-06.jpg
+    prompt: "At the very top of the Christmas tree, the head of a ginger and white tabby cat with green eyes, like a tree topper, slowly blinks and twitches its ears, then stays perfectly still. Cooper, the golden retriever sleeping on the rug with a gold star between his paws, gently wags his tail. The tree stays still and upright. The room does not change. Static camera. Photorealistic, sharp focus."

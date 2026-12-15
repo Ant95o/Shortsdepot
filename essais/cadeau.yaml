@@ -1,0 +1,6 @@
+# Le plus beau cadeau. Index : 1=la chute (image 5), 2=variante.
+plans:
+  - depart: essais/refs/cd-05.jpg
+    prompt: "The golden retriever lying on the floor next to the red gift box slowly wags its tail and gently nuzzles the ginger and white tabby cat sitting inside the box with a gold bow. The cat blinks slowly and leans its head against the dog. Calm, tender. Static camera. The room does not change. Photorealistic, sharp focus."
+  - depart: essais/refs/cd-05.jpg
+    prompt: "The golden retriever lying next to the red gift box wags its tail on the floor. The ginger and white tabby cat inside the box with a gold bow blinks slowly and rubs its cheek against the dog's head. Only small gentle movements. Static camera. Photorealistic, sharp focus."

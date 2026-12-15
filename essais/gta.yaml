@@ -1,0 +1,14 @@
+# GTA. Index : 1=p4 réveil, 2=p9 chat se relève, 3=p2 s'endort, 4=p10 secours Cooper ramasse l'os, 5=p6 poursuite, 6=p7 aspirateur.
+plans:
+  - depart: essais/refs/gta-04.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, asleep in his bed, startles and springs up onto his four legs: eyes suddenly wide open with the whites showing, ears shooting up, head jerking back. Only one dog moves. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/gta-09.jpg
+    prompt: "A ginger and white tabby cat with a white chest, white paws and green eyes, lying on its back on the wooden floor in front of a low grey sofa, rolls over, gets up and sits, shaking its head, ears askew, eyes blinking. A white chew bone lies still on the floor to its left. Only one cat. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/gta-02.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, lying in his bed with a white chew bone between his paws, falls asleep: his heavy eyelids close and his head suddenly drops onto the blanket, cheeks sagging. Only one dog moves. Slight zoom in. Photorealistic, sharp focus."
+  - depart: essais/refs/gta-10.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, trotting from the left, lowers his head without stopping, picks up the white chew bone from the floor in his mouth and keeps trotting to the right with a bouncy step, tail wagging, ears flopping. The ginger and white tabby cat sitting in front of the sofa stays perfectly still. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/gta-06.jpg
+    prompt: "Cooper, an adult golden retriever with golden fur and a red collar, steps out of his round grey bed and walks a few steps to the right, ears pricked forward, eyes wide and fixed ahead, mouth closed. Only one dog moves. Static camera. Photorealistic, sharp focus."
+  - depart: essais/refs/gta-07.jpg
+    prompt: "A ginger and white tabby cat with a white chest, white paws and green eyes sits on a round black robot vacuum gliding slowly to the right, a white chew bone in its mouth; the cat turns its head to look back over its shoulder, green eyes narrowed into mischievous slits, ears pointed forward. Only one cat. Low camera tracking to the right. Photorealistic, sharp focus."

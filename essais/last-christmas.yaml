@@ -1,0 +1,12 @@
+# Last Christmas (02/12), plans HF. Index : 1=p1 Cooper se lève, 2=p4 oreilles tombent, 3=p7 chat tourne la tête, 4=p9 Cooper ferme les yeux, 5=p10 chat jaloux. p5 = reprise du clip p1.
+plans:
+  - depart: essais/refs/lc-01.jpg
+    prompt: "The golden retriever with a red collar sitting under the Christmas tree with a red ball in his mouth stands up on his four legs and wags his tail, looking hopeful toward the right. The cat lying on the rug does not move. The camera stays still. Photorealistic, sharp focus."
+  - depart: essais/refs/lc-04.jpg
+    prompt: "Close-up of the golden retriever's face: his ears slowly droop down, he lowers his head and his eyes, looking sad and disappointed. Only one dog, no cat. The camera slowly pushes in. Photorealistic, sharp focus."
+  - depart: essais/refs/lc-05.jpg
+    prompt: "The ginger and white cat lying on the rug slowly turns its head from the left to the right, following something with its eyes, its eyes open wide in surprise. Only one cat, no dog. The camera stays still. Photorealistic, sharp focus."
+  - depart: essais/refs/lc-07.jpg
+    prompt: "The golden retriever lying in his round grey basket gently lowers his chin onto the red ball between his paws and slowly closes his eyes, looking happy and peaceful. The cat in the background does not move. The camera slowly pushes in. Photorealistic, sharp focus."
+  - depart: essais/refs/lc-05.jpg
+    prompt: "Close-up of the ginger and white cat lying on the rug: it turns its head toward the camera, flattens its ears backward and narrows its eyes, looking jealous and annoyed. Only one cat, no dog. The camera quickly pushes in. Photorealistic, sharp focus."

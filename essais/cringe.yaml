@@ -1,0 +1,10 @@
+# Cringe (30/11), plans HF. Index : 1=p1 Cooper fier, 2=p3 téléphone REC, 3=p7 se relève digne, 4=p12 se cache le museau.
+plans:
+  - depart: essais/refs/cr-01.jpg
+    prompt: "The golden retriever with a red collar sitting in the center of the living room puffs out his chest, slowly lifts his chin high with a proud, confident face, ears relaxed. Only one dog, no cat. The camera slowly pushes in. Photorealistic, sharp focus."
+  - depart: essais/refs/cr-02.jpg
+    prompt: "A black smartphone stands upright on a wooden wall shelf, a small red recording light blinks on its back, the plant leaves move slightly. No animal in the frame. The camera slowly pushes in on the phone. Photorealistic, sharp focus."
+  - depart: essais/refs/cr-06.jpg
+    prompt: "The golden retriever lying on his back on the wooden floor at the foot of the grey sofa quickly rolls onto his belly and sits up straight, head high, trying to look dignified. Only one dog, no cat. The camera stays still. Photorealistic, sharp focus."
+  - depart: essais/refs/cr-08.jpg
+    prompt: "The golden retriever with a red collar sitting at the foot of the grey sofa slowly lies down on the wooden floor and covers his muzzle with both front paws, embarrassed, eyes looking up. Only one dog, no cat. The camera stays still. Photorealistic, sharp focus."
