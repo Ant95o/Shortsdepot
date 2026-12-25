@@ -1,0 +1,9 @@
+# Papi déambulateur → course (25/12, pour s'amuser). Pont entre la sortie de la maison et la piste.
+plans:
+  - depart: essais/refs/papi-porte.jpg
+    duree: 5
+    prompt: "The elderly man in a grey sweater keeps pushing his blue rollator walker forward down the hallway, back view, walking quickly and determined. He reaches the glass front door, pushes it open and walks out into the bright sunny street outside. The camera follows behind him at the same height, smooth tracking shot. Realistic smartphone video, natural light, sharp focus."
+  - depart: essais/refs/papi-porte.jpg
+    duree: 5
+    graine: 7
+    prompt: "Back view: the old man with the blue rollator walker speeds up toward the bright glass door at the end of the hallway, opens it with one hand and steps outside into the sunlight, then keeps walking away fast on the sidewalk. Handheld camera following him. Same man, same walker, same clothes. Realistic, sharp focus."
